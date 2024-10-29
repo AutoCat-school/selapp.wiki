@@ -1,11 +1,11 @@
 ## Step 1: Download JDK (Java Development Kit)
-1. Truy cập trang tải Java chính thức: Bạn có thể tải phiên bản JDK mới nhất từ Oracle hoặc OpenJDK:
+1. Visit the official Java download page: You can download the latest JDK from either Oracle or OpenJDK. Here are two popular options:
 * Oracle JDK: [Oracle JDK Downloads](https://www.oracle.com/java/technologies/javase-downloads.html)
 * OpenJDK: [AdoptOpenJDK](https://adoptopenjdk.net/) or [Temurin](https://adoptium.net/).
 
-2. Chọn phiên bản JDK mới nhất: Trên trang tải về, hãy chọn phiên bản mới nhất (hoặc phiên bản bạn cần) và tải trình cài đặt cho Windows.
+2. Choose the latest JDK version: On the download page, select the latest version (or the version you need) and download the Windows installer.
 
-3. Tải trình cài đặt phù hợp: Chọn trình cài đặt .msi cho Windows x64.
+3. Download the appropriate installer: Choose the .msi installer for Windows x64.
 
 ## Step 2: Install JDK
 1. Run the installer: Once the download is complete, double-click the .msi file to start the installation process.
