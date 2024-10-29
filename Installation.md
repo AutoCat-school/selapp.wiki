@@ -13,6 +13,3 @@
 ### Appium
 * [For Window](https://github.com/AutoCat-school/Selapp/wiki/Install-Appium-%E2%80%90-Window)
 * For MacOS
-
-### Clone Project from Git
-(TBD)
