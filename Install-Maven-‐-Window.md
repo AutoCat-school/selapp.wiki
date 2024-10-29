@@ -14,7 +14,7 @@
 * After extraction, you will have a folder named something like apache-maven-3.x.x. Move this folder to a permanent location (e.g., `C:\Program Files\Apache\Maven`).
 
 ## Step 3: Set Up Environment Variables
-To run Maven from the command line, you need to set up the MAVEN_HOME environment variable and add Maven to the system's PATH.
+To run Maven from the command line, you need to set up the `MAVEN_HOME` environment variable and add Maven to the system's PATH.
 
 1. Open Environment Variables settings:
 * Right-click on the This PC icon on your desktop or in File Explorer, and select Properties.
